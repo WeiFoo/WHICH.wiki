@@ -18,12 +18,14 @@
 ![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_12.png)
 ![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_13.png)
 ![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_14.png)
+
 # Observation
+
 * Best,ManualUp, Minimum, and ManualDown are consistent. 
 * the performance of CART and Logistic Regression are as same as minimum, which is consistent with the original paper.
 * WHICH are almost the same as ManualUp in some case, it's not doing well for the time being. maybe something wrong.
 
-
 # Questions and Next Step
+
 * Doubt: when beta = 1000, B1 will be dominated by PF. The Larger B1 means the larger PF???
-* 
+* Make WHICH work BETTER!.... I mean fix possible bugs there.
