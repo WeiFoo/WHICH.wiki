@@ -28,4 +28,4 @@
 # Questions and Next Step
 
 * Doubt: when beta = 1000, B1 will be dominated by PF. The Larger B1 means the larger PF???
-* Make WHICH work BETTER!.... I mean fix possible bugs there.
+* Make WHICH work BETTER!.... I mean to fix possible bugs there.
