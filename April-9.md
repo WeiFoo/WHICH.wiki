@@ -1,1 +1,10 @@
-![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_1.png)# What I have done!
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_1.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_2.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_3.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_4.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_5.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_6.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_7.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_8.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_9.png)
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_10.png)
