@@ -25,5 +25,5 @@
 
 
 # Questions and Next Step
-* Doubt: when beta = 1000, B1 will be dominated by PF, then it seems not as expected.
+* Doubt: when beta = 1000, B1 will be dominated by PF. The Larger B1 means the larger PF???
 * 
