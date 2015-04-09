@@ -1,1 +1,1 @@
-# What I have done!
+![heheh](https://github.com/WeiFoo/WHICH/wiki/figure_1.png)# What I have done!
