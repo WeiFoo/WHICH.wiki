@@ -12,6 +12,7 @@
   * Bugs: which could lead very bad results!
   *  **pd** is chose to evaluate for tuning, to be consistent with CART
   * Improvements:
-     * more 
-  
+     * B measure, is it?
+     * improve pd, precision, accuracy. Right now, the results.....
 
+  
