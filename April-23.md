@@ -4,4 +4,8 @@
 * set how may picks in a row before a -mp case is checked.
 * always discretize continuous values equalInterval or equalFrequency
 * only put promising(with higher score) rules into the stack, not ALL candidate rules as I did now
+* update stack
+  * pick two rules(weighted stochastic picking), generate a new one
+  * push into stack
+
 
