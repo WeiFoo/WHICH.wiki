@@ -3,4 +3,5 @@
 * set the minimum improvement required per -check picks, stopping criteria
 * set how may picks in a row before a -mp case is checked.
 * always discretize continuous values equalInterval or equalFrequency
+* only put promising rules into the stack, not all rules as I did now
 
