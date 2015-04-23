@@ -14,6 +14,34 @@
   * precision:
   * pd/loc:mPD/(float)mEffort
 
+```
+iv(g)                          = [ [ 1 to 63 ](7) ]
+Score:0.400208
+PD:0.571429
+PF:0.6
+
+locomment                      = [ [ 6 to 339 ](7) ]
+Score:0.555737
+PD:0.714286
+PF:0.444444
+
+loc                            = [ [ 8 to 423 ](7) ]
+Score:0.500484
+PD:0.857143
+PF:0.5
+
+uniq_opnd                      = [ [ 10 to 314 ](7) ]
+Score:0.50026
+PD:0.714286
+PF:0.5
+
+total_op                       = [ [ 26 to 1261 ](7) ]
+AND loc                        = [ [ 8 to 423 ](7) ]
+Score:0.50026
+PD:0.714286
+PF:0.5
+```
+
 # Notes
 * lift = # of class1 * 2^1 + # of class2 * 2^2
 * probsupport = count the frequency of best and rest class for each attribute-value pair.
