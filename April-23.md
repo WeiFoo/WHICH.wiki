@@ -10,4 +10,14 @@
   * every # of check will evaluate the best rule, if improved (newest/oldbest - 1 > target) then stop.
 
 # Issues of Cpp
-* [discretization](https://github.com/WeiFoo/WHICH/blob/master/CppVersion1.0/cpp/Data.cpp#L220-274)
+* discretization: bins = 7, and one discretization of the attribute is 
+```
+        [0] = "[ 0 to 43.19 ]"
+        [1] = "[ 44.97 to 110.41 ]"
+        [2] = "[ 110.41 to 227.43 ]"
+        [3] = "[ 158.12 to 440.83 ]"
+        [4] = "[ 158.12 to 745.68 ]"
+        [5] = "[ 158.12 to 1655.41 ]"
+        [6] = "[ 158.12 to 17124.3 ]"
+```
+[Code is here!!!](https://github.com/WeiFoo/WHICH/blob/master/CppVersion1.0/cpp/Data.cpp#L220-274)
