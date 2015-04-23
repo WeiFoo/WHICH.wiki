@@ -15,7 +15,8 @@
   * pd/loc:mPD/(float)mEffort
 
 ```
-data set: cm1Train.csv, cm1Test.csv
+DATA SET: cm1Train.csv, cm1Test.csv
+
 iv(g)                          = [ [ 1 to 63 ](7) ]
 Score:0.400208
 PD:0.571429
