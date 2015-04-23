@@ -9,6 +9,10 @@
   * push into stack
   * every # of check will evaluate the best rule, if improved (newest/oldbest - 1 > target) then stop.
 
+# Notes
+* lift = # of class1 * 2^1 + # of class2 * 2^2
+* probsupport = count the frequency of best and rest class for each attribute-value pair.
+
 # Issues of Cpp
 * discretization: bins = 7, and one discretization of the attribute is (from coding debug)
 ```
