@@ -9,3 +9,5 @@
   * push into stack
   * every # of check will evaluate the best rule, if improved (newest/oldbest - 1 > target) then stop.
 
+# Issues of Cpp
+* 
