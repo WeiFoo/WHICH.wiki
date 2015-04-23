@@ -10,4 +10,4 @@
   * every # of check will evaluate the best rule, if improved (newest/oldbest - 1 > target) then stop.
 
 # Issues of Cpp
-* discretization : [sd](https://github.com/WeiFoo/WHICH/blob/master/CppVersion1.0/cpp/Data.cpp#L220-250)
+* [discretization](https://github.com/WeiFoo/WHICH/blob/master/CppVersion1.0/cpp/Data.cpp#L220-250)
