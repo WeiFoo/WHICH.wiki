@@ -17,31 +17,30 @@
 ```
 DATA SET: cm1Train.csv, cm1Test.csv
 
+loc                            = [ [ 8 to 423 ](7) ]
+Score:0.860462
+PD:0.857143
+PF:0.139535
+
 iv(g)                          = [ [ 1 to 63 ](7) ]
-Score:0.400208
+Score:0.860225
 PD:0.571429
-PF:0.6
+PF:0.139535
+
+uniq_op                        = [ [ 11 to 72 ](7) ]
+Score:0.837229
+PD:0.857143
+PF:0.162791
 
 locomment                      = [ [ 6 to 339 ](7) ]
-Score:0.555737
+Score:0.906805
 PD:0.714286
-PF:0.444444
-
-loc                            = [ [ 8 to 423 ](7) ]
-Score:0.500484
-PD:0.857143
-PF:0.5
+PF:0.0930233
 
 uniq_opnd                      = [ [ 10 to 314 ](7) ]
-Score:0.50026
+Score:0.883568
 PD:0.714286
-PF:0.5
-
-total_op                       = [ [ 26 to 1261 ](7) ]
-AND loc                        = [ [ 8 to 423 ](7) ]
-Score:0.50026
-PD:0.714286
-PF:0.5
+PF:0.116279
 ```
 
 # Notes
