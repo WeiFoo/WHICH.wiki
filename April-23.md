@@ -8,6 +8,14 @@
   * pick two rules(weighted stochastic picking), generate a new one
   * push into stack
   * every # of check will evaluate the best rule, if improved (newest/oldbest - 1 > target) then stop.
+* different score type:
+  * effort : B1 expression
+  * pdpf: B1, but gamma = 0
+  * probsupt: pd^2/(pd+pf)
+  * pd/effort:  pd/effort
+  * ripper: p/(p+n)
+  * precision:
+  * pd/loc:mPD/(float)mEffort
 
 # Notes
 * lift = # of class1 * 2^1 + # of class2 * 2^2
