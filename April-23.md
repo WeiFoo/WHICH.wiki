@@ -10,7 +10,7 @@
   * every # of check will evaluate the best rule, if improved (newest/oldbest - 1 > target) then stop.
 
 # Issues of Cpp
-* discretization: bins = 7, and one discretization of the attribute is 
+* discretization: bins = 7, and one discretization of the attribute is (from coding debug)
 ```
         [0] = "[ 0 to 43.19 ]"
         [1] = "[ 44.97 to 110.41 ]"
