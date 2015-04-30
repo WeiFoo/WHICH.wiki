@@ -9,5 +9,8 @@
 ## Default data set in cpp (cm1)
 * defects in testing:7/50
 * defects in training:42/448
+
+*N = 2
+![heheh](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0430/2.png)
 *N=4,8, the same results
 ![heheh](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0430/1.png)
