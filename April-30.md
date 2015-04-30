@@ -52,3 +52,6 @@ PF:0
 *N = 8
 ![heheh](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0430/3.png)
 
+# Observation:
+* results more depend on the distribution of data sets
+* the performance of N = 2 is better than N= 4 or 8 can not be verified right now.
