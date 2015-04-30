@@ -9,4 +9,4 @@
 ## Default data set in cpp (cm1)
 * defects in testing:7/50
 * defects in training:42/448
-![heheh](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0416/57.png)
+![heheh](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0430/apr_1.png)
