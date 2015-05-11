@@ -2,8 +2,9 @@
 For each repeat:
 
 1. generate test and train data in versions of arff and csv(both version including the same data).
-2. call CPP version of WHICH to train model and test, and write results of effort-pd pairs into local file
-3. call CART, manualUP, manualDown methods in python and generate effort-pd paris.
-4. 
+2. call CPP version of WHICH to train model and test, and write results of effort-pd pairs into local RESULT file
+3. call BEST, CART, manualUP, manualDown methods in python and generate effort-pd paris.
+4. using trapezoidal rule to calculate the AUC of BEST, CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8
+
  
  
