@@ -1,2 +1,8 @@
 # 10 repeats of 3-cross evaluation
 For each repeat:
+1. generate test and train data in versions of arff and csv(both version including the same data).
+2. call CPP version of WHICH to train model and test, and write results of effort-pd pairs into local file
+3. call CART, manualUP, manualDown methods in python and generate effort-pd paris.
+4. 
+ 
+ 
