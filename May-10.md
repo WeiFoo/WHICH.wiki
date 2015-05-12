@@ -8,7 +8,7 @@ Then make
 ```
 2. call CPP version of WHICH to train model and test, and write results of effort-pd pairs into a local RESULT file
 3. call BEST, CART, manualUP, manualDown methods in python and generate effort-pd pairs.
-4. use trapezoidal rule to calculate the area of AUC for BEST, CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8
+4. use **trapezoidal rule** to calculate the area of AUC for BEST, CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8
 5. calculate the area percentage of CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8 over BEST.
  
 
