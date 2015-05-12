@@ -1,5 +1,5 @@
 # 10 repeats of 3-cross evaluation
-## pseudo code
+## PSEUDO CODE
 ```
     result = []
     for k in range(10):
@@ -18,7 +18,7 @@
           
           
 ```
-
+## DETAILS
 **For each repeat:**
 
 1. generate 3 groups of testing and training data(3-cross evaluation): 
