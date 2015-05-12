@@ -43,7 +43,7 @@ with each testing-training data set (e.g., test0,train0),
 
 **Please open a duplicate tab to compare the following results!**
 
-**the ranks here are reversed**
+**the ranks here are reversed! different from the paper**
 
 **median is the area percentage over BEST**
 ```
