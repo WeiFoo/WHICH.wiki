@@ -118,7 +118,10 @@ DONE!
 
 ## What's NEXT
 * At this time, I still can't reject the paper! I would spent two more days to check all the logics of the codes.
-  Make sure the code is working as what I'm understanding. I need consecutive time to do this.
+  Make sure the code is working as what I'm understanding. I need consecutive blocks of time to do this.
+* as possible as I can, to make it bug free.
+* Since I changes some codes in cpp that are obvious bugs(e.g., discretization, calculate pf.), I probably willrun the original code, no any changes to the logics of the code, and see whether I can get a different results!
+* I hear any advice from my advisor!
 
 
 
