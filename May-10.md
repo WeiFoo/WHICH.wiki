@@ -9,6 +9,8 @@ For each repeat:
  test0:A, train0:B+C
  test1:B, train1:A+C
  test2:C, train2:A+B
+notes: for my experiment, test0.csv for python and test0.arff for cpp are the same data
+but different formats!
 ```
 2. call CPP version of WHICH to train model and test, and write results of effort-pd pairs into a local RESULT file
 3. call BEST, CART, manualUP, manualDown methods in python and generate effort-pd pairs.
