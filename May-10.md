@@ -1,10 +1,22 @@
 # 10 repeats of 3-cross evaluation
 ## pseudo code
 ```
+    result = []
     for k in range(10):
       data=["cm1","wm1","kc1","kc2","kc3","pc1"]
       for one in data:
-        testTrain = [(test0,train0),(test1,train1),(test2,train2)]
+        testTrain = [(test0,train0),(test1,train1),(test2,train2)] # 3-way cross evaluation
+        for (test,train) in testTrain:
+           call: which-2,which-4,which-8 in cpp ( actually, it's the executable file)
+           call: Best, manualUP,manualDown,CART in python
+           collect all the effort-pd coordinates
+    use Trapezoidal rule to calculate area
+    calculate area percentage over BEST
+    call scott-knott to generate final results
+
+
+          
+          
 ```
 
 **For each repeat:**
