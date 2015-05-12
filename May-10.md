@@ -42,6 +42,7 @@ with each testing-training data set (e.g., test0,train0),
 ## RESULTS
 
 **Please open a duplicate tab to compare the following results!**
+**the ranks here are reversed**
 ```
 **************cm1***************
 
