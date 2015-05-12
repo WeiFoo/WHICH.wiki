@@ -105,5 +105,12 @@ rank ,                 name ,    med   ,  iqr
 DONE!
 
 ```
+
+## Observations
+* Based on this result, WHICH-2 is not the best one, I haven't repeat WHICH paper results yet!
+* manualUP and manualDown got similar results in data sets of cm1,kc1,kc2,pc
+
+
+
  
  
