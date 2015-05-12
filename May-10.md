@@ -3,7 +3,7 @@ For each repeat:
 
 1. 3-cross evaluation: generate test data (1/3) and train data (the rest 2/3) in .arff and .csv(both arff and csv have the same data).
 ```
- for example, cm1 has 495 rows, shuffle the data,
+ for example, cm1 has 495 rows, for each repeat, shuffle the data,
  divided into groups of A, B, C, each with 165 rows.
  then the test and train data are generated as:
  test0:A, train0:B+C
