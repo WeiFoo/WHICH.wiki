@@ -1,8 +1,7 @@
 # 10 repeats of 3-cross evaluation
-For each repeat:
+**For each repeat:**
 
-1. 3-cross evaluation: generate test data (1/3) and train data (the rest 2/3) in .arff and .csv(both arff and csv have the same data).
-
+1. generate 3 groups of testing and training data(3-cross evaluation): 
 ```
  for example, cm1 has 495 rows, for each repeat, shuffle the data,
  divided into groups of A, B, C, each with 165 rows.
@@ -10,9 +9,11 @@ For each repeat:
  test0:A, train0:B+C
  test1:B, train1:A+C
  test2:C, train2:A+B
-notes: for my experiment, test0.csv for python and 
-test0.arff for cpp are the same data but with different formats!
+notes: for my experiment, test0.csv for learners in python and 
+test0.arff for learners in cpp, both of them are exactly the same data but in different formats!
 ```
+with each testing-training data set (e.g., test0,train0),
+
 2. call CPP version of WHICH to train model and test, and write results of effort-pd pairs into a local RESULT file
 3. call python version of BEST, CART, manualUP, manualDown methods and generate effort-pd pairs.
 4. use **trapezoidal rule** to calculate the area of AUC for BEST, CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8
