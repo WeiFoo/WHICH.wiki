@@ -41,7 +41,7 @@ with each testing-training data set (e.g., test0,train0),
 
 ## RESULTS
 
-**Please open a duplicate tab before proceeding**
+**Please duplicate this tab before proceeding**
 
 **the ranks here are reversed! different from the paper**
 
