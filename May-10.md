@@ -39,15 +39,12 @@ with each testing-training data set (e.g., test0,train0),
 4. use **trapezoidal rule** to calculate the area of AUC for BEST, CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8
 5. calculate the area percentage of CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8 over BEST.
 
-## RESULTS
+## EXPERIMENT RESULTS
 
-**Please duplicate this tab before proceeding **
-
-**the ranks here are reversed! the higher, the better, different from the paper**
-
-**median is the area percentage over BEST**
-
-Go to see results in fullscreen->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/results.txt)
+* **Please duplicate this tab before proceeding **
+* the ranks here are reversed! the higher, the better, different from the paper
+* median is the area percentage over BEST
+* Go to see results in fullscreen->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/results.txt)
 ```
 **************cm1***************
 
@@ -112,6 +109,7 @@ rank ,                 name ,    med   ,  iqr
 DONE!
 
 ```
+## PAPER RESULTS
 ![hehe](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/p1.png)
 ![hehe](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/p2.png)
 ## Observations
