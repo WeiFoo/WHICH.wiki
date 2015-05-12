@@ -41,7 +41,7 @@ with each testing-training data set (e.g., test0,train0),
 
 ## EXPERIMENT RESULTS
 
-* **Please duplicate this tab before proceeding **
+* **Please duplicate this tab before proceeding**
 * the ranks here are reversed! the higher, the better, different from the paper
 * median is the area percentage over BEST
 * Go to see results in fullscreen->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/results.txt)
