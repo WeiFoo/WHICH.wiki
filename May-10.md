@@ -29,8 +29,9 @@
  test0:A, train0:B+C
  test1:B, train1:A+C
  test2:C, train2:A+B
-notes: for my experiment, test0.csv for learners in python and 
-test0.arff for learners in cpp, both of them are exactly the same data but in different formats!
+notes: for my experiment, test0.csv(train0.csv) for learners in python and 
+test0.arff(train0.arff) for learners in cpp, both of them are exactly the
+same data but in different formats!
 ```
 with each testing-training data set (e.g., test0,train0),
 
