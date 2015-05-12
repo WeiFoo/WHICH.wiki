@@ -1,4 +1,12 @@
 # 10 repeats of 3-cross evaluation
+## pseudo code
+```
+    for k in range(10):
+      data=["cm1","wm1","kc1","kc2","kc3","pc1"]
+      for one in data:
+        testTrain = [(test0,train0),(test1,train1),(test2,train2)]
+```
+
 **For each repeat:**
 
 1. generate 3 groups of testing and training data(3-cross evaluation): 
@@ -18,7 +26,7 @@ with each testing-training data set (e.g., test0,train0),
 3. call python version of BEST, CART, manualUP, manualDown methods and generate effort-pd pairs.
 4. use **trapezoidal rule** to calculate the area of AUC for BEST, CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8
 5. calculate the area percentage of CART, manualUP, manualDown, WHICH-2, WHICH-4,WHICH-8 over BEST.
- 
+
 
  
  
