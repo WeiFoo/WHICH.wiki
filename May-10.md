@@ -114,7 +114,11 @@ DONE!
 ![hehe](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/p2.png)
 ## Observations
 * Based on this result, WHICH-2 is not the best one, I haven't repeat WHICH paper results yet!
-* manualUP and manualDown got similar results in data sets of cm1,kc1,kc2,pc
+* manualUP and manualDown got similar results in data sets of cm1,kc1,kc2,pc1
+
+## What's NEXT
+* At this time, I still can't reject the paper! I would spent two more days to check all the logics of the codes.
+  Make sure the code is working as what I'm understanding. I need consecutive time to do this.
 
 
 
