@@ -7,7 +7,7 @@
   * Nothing! but may be something here!
 
 # Experiment
-* Data : ar3, ar4, ar5, cm1, kc1, kc2, kc3, mw1, pc1(same as Milton)
+* Data : ar3, ar4, ar5, cm1, kc1, kc2, kc3, mw1, pc1( all used by Milton)
 * Learner :
 
  ```
