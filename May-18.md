@@ -1,0 +1,2 @@
+# Issues
+* According to [ Data Quality: Some Comments on the NASA Software Defect Data Sets](http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=6464273), **wm1** and **KC3** data sets should include 403 and 458 instances, however the version in teraPromise is 252 and 183, respectively. 
