@@ -18,6 +18,7 @@
   RIPPER       # all with default settings since no further details
   naive Bayes  # about parameters in the original paper
 ```
+* Evaluation:
 
 
    
