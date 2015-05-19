@@ -21,4 +21,9 @@
 * Evaluation: 10 repeats of 3-way cross-evaluation. Each run randomized the order of data 10 times(did as Milton)
 * Metric: area ratio of the BEST learner (calculated by trapezoidal rule)
 
+## EXP1
+ * WHICH: this is the version that I fixed obvious bug in cpp code.
+ * result: (the larger the better) ==>[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0519/WHICHresults0518.txt)
+ 
+
    
