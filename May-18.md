@@ -18,7 +18,7 @@
   RIPPER       # all are with default settings because no further details
   naive Bayes  # are mentioned about parameters in the original paper
 ```
-* Evaluation:
+* Evaluation: 10 repeats of 3-way cross-evaluation. Each run randomized the order of data 10 times(did as Milton)
 
 
    
