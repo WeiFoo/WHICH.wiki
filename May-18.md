@@ -14,9 +14,9 @@
   BEST, manualUP, manualDOWN, 
   WHICH-2, WHICH-4, WHICH-8
   Micro-20
-  C4.5         # using python-weak-wrapper to call J48, JRip, naiveBayes in Weka
-  RIPPER       # all with default settings.
-  naive Bayes  # 
+  C4.5         # using python-weak-wrapper to call J48, JRip and naiveBayes.
+  RIPPER       # all with default settings since no further details
+  naive Bayes  # about parameters in the original paper
 ```
 
 
