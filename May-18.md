@@ -21,7 +21,8 @@
   C4.5         # use python-weak-wrapper to call J48
   RIPPER       # use python-weak-wrapper to call JRip 
   naive Bayes  # use python-weak-wrapper to call naiveBayes
-note:C4.5, RIPPER and naive Bayes are with default settings because no
+
+NOTE: C4.5, RIPPER and naive Bayes are with default settings because no
  further details are mentioned in the original paper
 ```
 * Evaluation: 10 repeats of 3-way cross-evaluation. Each run randomized the order of data 10 times(did as Milton)
