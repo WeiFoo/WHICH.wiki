@@ -18,9 +18,11 @@
   WHICH-4      # cpp, bins = 4
   WHICH-8      # cpp, bins = 8
   Micro-20     # cpp, variant of which-2 that learns from 20+20 of def and non defective modules
-  C4.5         # use python-weak-wrapper to call J48, JRip and naiveBayes.
-  RIPPER       # all are with default settings because no further details
-  naive Bayes  # are mentioned about parameters in the original paper
+  C4.5         # use python-weak-wrapper to call J48
+  RIPPER       # use python-weak-wrapper to call JRip 
+  naive Bayes  # use python-weak-wrapper to call naiveBayes
+note:C4.5, RIPPER and naive Bayes are with default settings because no
+ further details are mentioned in the original paper
 ```
 * Evaluation: 10 repeats of 3-way cross-evaluation. Each run randomized the order of data 10 times(did as Milton)
 * Metric: area ratio of the BEST learner (calculated by trapezoidal rule)
