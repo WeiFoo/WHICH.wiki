@@ -20,11 +20,8 @@
 ```
 * Evaluation: 10 repeats of 3-way cross-evaluation. Each run randomized the order of data 10 times(did as Milton)
 * Metric: area ratio of the BEST learner (calculated by trapezoidal rule)
-
-# Results
-
-
-# [PAPER RESULTS](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
+* [Experiment results](https://github.com/WeiFoo/WHICH/wiki/Results0519)
+* [Paper results](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
 
 # Observations
 * Based on this result, WHICH-2 is not the best one, I haven't repeated WHICH paper results yet!
