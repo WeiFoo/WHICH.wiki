@@ -11,7 +11,9 @@
 * Learner :
 
  ```
-  BEST, manualUP, manualDOWN, 
+  BEST         # select all the defective instances and sort by loc 
+  manualUP     # sort instances by loc
+  manualDOWN   # sort instances by loc in reversed order
   WHICH-2, WHICH-4, WHICH-8
   Micro-20
   C4.5         # use python-weak-wrapper to call J48, JRip and naiveBayes.
