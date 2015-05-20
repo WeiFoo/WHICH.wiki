@@ -4,6 +4,7 @@
   * Empirical research or data mining research is so sensitive to the data, WHO can guarantee the data they used is what they expected to use! 
   * We don't know how many papers working on disrupted data sets, however, all results from those paper are quite skeptical!
   * We spend time collecting data for tera-Promise, but, what if some wrong data sets unintentionally collected by the original author that would be extensively used in some domains, WHO will be responsible for the resultant disasters. Original author, us, or no one!
+  * It seems that people always claim their efforts to offer the data sets (cite! cite! cite!!)but never think about the adverse effects of wrong data.
   * Nothing! but may be something here!
 
 # Experiment
