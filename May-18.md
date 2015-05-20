@@ -17,7 +17,7 @@
   WHICH-2      # cpp, bins =2
   WHICH-4      # cpp, bins = 4
   WHICH-8      # cpp, bins = 8
-  Micro-20     # cpp, variant of which-2 that learns from 20+20 examples of defective and non defective modules
+  Micro-20     # cpp, variant of which-2 that learns from 20+20 of def and non defective modules
   C4.5         # use python-weak-wrapper to call J48, JRip and naiveBayes.
   RIPPER       # all are with default settings because no further details
   naive Bayes  # are mentioned about parameters in the original paper
