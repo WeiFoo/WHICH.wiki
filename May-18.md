@@ -27,6 +27,8 @@ NOTE: C4.5, RIPPER and naive Bayes are with default settings because no
 ```
 * Evaluation: 10 repeats of 3-way cross-evaluation. Each run randomized the order of data 10 times(did as Milton)
 * Metric: area ratio of the BEST learner (calculated by trapezoidal rule)
+
+# Results
 * [Experiment results](https://github.com/WeiFoo/WHICH/wiki/Results0519)
 * [Paper results](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
 
