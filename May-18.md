@@ -28,7 +28,7 @@
 * [Paper results](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
 
 # Observations
-* Based on this result, WHICH-2 is not the best one, I haven't repeated WHICH paper results yet!
-* manualUP and manualDown got similar results in data sets of cm1,kc1,kc2,pc1
+* manualUP and manualDown almost match all the results from the paper.
+* 
 
    
