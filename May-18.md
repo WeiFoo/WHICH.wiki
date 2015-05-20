@@ -143,6 +143,12 @@ rank ,                 name ,    med   ,  iqr
    5 ,                 C4.5 ,      80  ,    13 (               |   ---  *--   ), 0.62,  0.75,  0.80,  0.82,  0.89
 DONE!
 ```
- 
+# PAPER RESULTS
+![hehe](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/p1.png)
+![hehe](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/p2.png)
+![hehe](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0510/p3.png)
+# Observations
+* Based on this result, WHICH-2 is not the best one, I haven't repeated WHICH paper results yet!
+* manualUP and manualDown got similar results in data sets of cm1,kc1,kc2,pc1
 
    
