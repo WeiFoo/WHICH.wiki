@@ -30,6 +30,7 @@
 # Observations
 * manualUP and manualDown almost match all the results from the paper.
 * C4.5 and RIPPER have several default parameters in J48 and JRip implementation. They may and should have huge effect on the results.
+* WHICH does not perform well.
 
 
    
