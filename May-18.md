@@ -28,9 +28,9 @@
 * [Paper results](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
 
 # Observations
-* manualUP and manualDown almost match all the results from the paper.
-* C4.5 and RIPPER have several default parameters in J48 and JRip implementation. They may and should have huge effect on the results. Since no details about those parameters in the paper, we can't repeat the results with the default ones.
-* WHICH does not perform well.
+* **manualUP** and **manualDown** almost match all the results from the paper.
+* **C4.5** and **RIPPER** have several default parameters in J48 and JRip implementation. They may and should have huge effect on the results. Since no details about those parameters in the paper, we can't repeat the results with the default ones.
+* **WHICH** does not perform well.
 
 
    
