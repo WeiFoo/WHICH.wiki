@@ -26,5 +26,5 @@ then stop generating new rules, return that rule as the best.
 
 * Tune: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16)[**beta is tuned**]
 * results:-->[link](https://github.com/WeiFoo/WHICH/wiki/result0528)
- * tuned parameters for which in each evaluation: -->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0529/0528optimal_parameters.txt)
+* tuned parameters for which in each evaluation: -->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0529/0528optimal_parameters.txt)
 * paper results: -->[link](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
