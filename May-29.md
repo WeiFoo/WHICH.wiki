@@ -1,8 +1,9 @@
 # Tuning WHICH
- * designs: 10 repeats 3-way cross evaluation, for each evaluation, I do a tuning for which.
+ * designs: 10 repeats 3-way cross evaluation, for each evaluation, I tuned which.
+all learners considered here use the same test data set.
 
   ```
-For each experiment, generate new data sets as follows
+For each evaluation, generate new data sets as follows
 Testing data:  1/3 of the original data. 
 Tuning data: 1/3 of the 2/3 original data.
 Training data: the remaining 2/3 of the 2/3 original data. 
