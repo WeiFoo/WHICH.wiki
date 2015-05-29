@@ -24,6 +24,5 @@ then stop generating new rules, return that rule as the best.
 # EXP2: 
 
 * Tune: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16)[**beta is tuned**]
-
 * results:-->[link](https://github.com/WeiFoo/WHICH/wiki/result0528)
 * paper results: -->[link](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
