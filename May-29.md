@@ -32,4 +32,4 @@ then stop generating new rules, return that rule as the best.
 
 # Conlucsion
 * Tuning does not help a lot, in the sense that no tuned WHICH outperforms all others.
-*
+* Can't verify the paper's result!
