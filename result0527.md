@@ -1,3 +1,4 @@
+Tune: alpha, gamma, improvements, bins (**beta = 1000**)
 ```
 ***************ar3***************
 
