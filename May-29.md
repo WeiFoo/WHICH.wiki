@@ -1,5 +1,5 @@
 # Tuning WHICH
- * DE: life = 5, np = 10, stop criteria: if the best score of this generation is not improved than the previous generation, loose life.
+ * DE: life = 5, np = 10, stop criteria: if the best score of this generation is not improved than the previous generation, lose life.
  * Some details: 10 repeats 3-way cross evaluation, for each evaluation, I tuned which.
 all learners considered here use the same test data set.
 
