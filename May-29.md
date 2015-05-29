@@ -10,7 +10,8 @@ Training data: the remaining 2/3 of the 2/3 original data.
 ```
 
 # EXP1
- * Tune: alpha=(0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16) [**beta= 1000, not tuned**]
+ * Tune: alpha=(0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16) [**beta= 1000, not tuned**, corresponding 
+range is listed for each paramter]
 
 ```
 improvement: this parameter is a threshold(or stop criteria), 
