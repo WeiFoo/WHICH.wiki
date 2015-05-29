@@ -1,6 +1,6 @@
 # Tuning WHICH
  * DE: life = 5, np = 10, stop criteria: if the best score of this generation is not improved than the previous generation, lose life.
- * Some details: 10 repeats 3-way cross evaluation, for each evaluation, I tuned WHICH( so, totally, takes around 14 hours to run each experiment).
+ * Some details: 10 repeats 3-way cross evaluation, for each evaluation, I tuned WHICH( so, totally, it takes around 14 hours to run each experiment).
 
   ```
 For each evaluation, generate new data sets as follows
