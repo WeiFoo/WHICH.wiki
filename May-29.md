@@ -11,7 +11,12 @@ Training data: the remaining 2/3 of the 2/3 original data.
 
 # EXP1
  * Tune: alpha=(0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16) [**beta= 1000, not tuned**]
- (improvement: this parameter is a threshold, when a new rule generated that can improve the old score by 0.2(default), then stop generating new rules, return that rule as the best.)
+
+```
+improvement: this parameter is a threshold(or stop criteria), 
+when a new rule generated that can improve the old score by 0.2(default), 
+then stop generating new rules, return that rule as the best.
+```
 
  * results:-->[link](https://github.com/WeiFoo/WHICH/wiki/result0527)
    
