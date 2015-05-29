@@ -28,3 +28,7 @@ then stop generating new rules, return that rule as the best.
 * results:-->[link](https://github.com/WeiFoo/WHICH/wiki/result0528)
 * tuned parameters for which in each evaluation: -->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0529/0528optimal_parameters.txt)
 * paper results: -->[link](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
+
+# Conlucsion
+* Tuning does not help a lot, in the sense that no tuned WHICH outperforms all others.
+*
