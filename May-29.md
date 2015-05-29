@@ -3,7 +3,7 @@
  * Some details: 10 repeats 3-way cross evaluation, for each evaluation, I tuned WHICH( so, totally, it takes around 14 hours to run each experiment).
 
   ```
-With 3 way cross evaluation, for each evaluation, data sets are divided as follows
+With 3-way cross evaluation, for each evaluation, data sets are divided as follows
 Testing data:  1/3 of the original data. 
 Tuning data: 1/3 of the 2/3 original data.
 Training data: the remaining 2/3 of the 2/3 original data. 
