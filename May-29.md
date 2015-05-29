@@ -1,3 +1,15 @@
-# What I have done! -- Tuning
-* EXP1: alpha=(0~1),beta= 1000, gamma=(0~1), improvements=(0~0.5), bins=(2~16) 
-* EXP2: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16)
+# EXP1
+ * Tune: alpha=(0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16) [**beta= 1000, not tuned**]
+ * designs: 10 repeats 3-way cross evaluation
+
+  ```
+For each experiment,
+
+Testing data:  1/3 of the original data. 
+Tuning data: 1/3 of the 2/3 original data.
+Training data: the remaining 2/3 of the 2/3 original data. 
+```
+ * results:
+   
+# EXP2: 
+* Tune: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16)[**beta is tuned**]
