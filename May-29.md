@@ -31,6 +31,6 @@ then stop generating new rules, return that rule as the best.
 * paper results: -->[link](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
 
 # Conlucsion
-* Tuning does not help a lot, in the sense that no tuned WHICH outperforms all others.
+* Tuning does not help a lot, in the sense that no tuned-WHICH in any data set outperforms all other typical learners(NB,C4.5, Ripper).
 * Can't verify the paper's result.
 * tuning WHICH is not good as expected.
