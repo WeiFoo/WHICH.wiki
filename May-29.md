@@ -10,7 +10,7 @@ Training data: the remaining 2/3 of the 2/3 original data.
 ```
 
 # EXP1
- * Tune: alpha=(0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16) [**beta= 1000, not tuned**, corresponding 
+ * Tune: alpha=(0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~20) [**beta= 1000, not tuned**, corresponding 
 range is listed for each paramter]
 
 ```
@@ -25,7 +25,7 @@ then stop generating new rules, return that rule as the best.
    
 # EXP2
 
-* Tune: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~16)[**beta is tuned**]
+* Tune: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~20)[**beta is tuned**]
 * results:-->[link](https://github.com/WeiFoo/WHICH/wiki/result0528)
 * tuned parameters for which in each evaluation: -->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0529/0528optimal_parameters.txt)
 * paper results: -->[link](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
