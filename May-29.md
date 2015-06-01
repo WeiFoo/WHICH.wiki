@@ -30,7 +30,7 @@ then stop generating new rules, return that rule as the best.
 * tuned parameters for which in each evaluation: -->[link](https://raw.githubusercontent.com/wiki/WeiFoo/WHICH/0529/0528optimal_parameters.txt)
 * paper results: -->[link](https://github.com/WeiFoo/WHICH/wiki/WHICH_results_in_the_paper)
 
-# EXP2
+# EXP3(NEW)
 
 * DE: life = 5, **np = 50**, stop criteria: if the best score of this generation is not improved than the previous generation, lose life.
 * Tune: alpha=(0~1),beta= (0~1), gamma=(0~1), improvements=(0~0.5), bins=(2~20)[**beta is tuned**]
