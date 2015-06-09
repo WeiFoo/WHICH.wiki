@@ -1,5 +1,5 @@
 # asked to do
-* Repeat results of HDP
+* Repeat results of ***
 
 # progress
 * data collecting and processing done
