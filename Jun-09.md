@@ -17,7 +17,7 @@
 + I : indenpendent vars in source known
 + i : indepnentn vars in target known
 + D : deponent vars in source known
-+ d : indeponent vars in target known
++ d : deponent vars in target known
 
 + Classic problems: =!IiDd
 + ICSE'13 (Nam): !=IiDd
